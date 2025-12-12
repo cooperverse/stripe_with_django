@@ -1,0 +1,9 @@
+{% if not product.in_cart %}
+    <a href="{% url "add_to_cart" product.id %}" class="button !block !rounded-full !bg-black hover:!bg-neutral-500 text-center" data-bind-href="pricing">
+        Add to Cart
+    </a>
+{% else %}
+    <a href="{% url "cart" %}" class="button !block !rounded-full !bg-green-600 hover:!bg-green-700 text-center" data-bind-href="pricing">
+        Added to Cart
+    </a>
+{% endif %}
